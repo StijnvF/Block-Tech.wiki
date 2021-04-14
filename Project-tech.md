@@ -9,7 +9,7 @@ Bij de license ben ik voor MIT gegaan. Dit omdat hij kort en makkelijk is maar n
 
 
 ## Job Stories
-* 
+* Wanneer ik... wil ik... zodat ik...
 
 ## Requirements list
 
