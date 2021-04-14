@@ -1,18 +1,32 @@
 # Week 1
+
 ## Git en Github
 Ik ben helemaal nieuw met Git. Alle kennis die ik heb van Github heb ik eerder dit jaar opgedaan bij frontend 2. Het lezen van de stof over Git en Github hebben mij meer inzicht gegeven in hoe beide werken, en ook hoe ze samenwerken. Het is gelukt om een repo op te zetten met de benodigde dingen. 
+
 ## Terminal
 De tutorial heeft van de terminal was goed om te doen. Op deze manier kon ik de dingen die ik had gelezen en gehoord in de les wat meer toepassen en in de praktijk testen. De eerdere vragen gingen soepel, en later moest ik wat dingen opzoeken maar goed te doen. 
+
 ## License
 Bij de license ben ik voor MIT gegaan. Dit omdat hij kort en makkelijk is maar nog steeds doeltreffend. Ook kan iedereen alles doen zolang ze maar een kopie van de license toevoegen. 
-## Concept
 
+## Concept
+Mijn concept is een matching-app die mensen gaat matchen op basis van lengte. Je kan op deze manier op zoek gaan naar vrienden of een partner die voor jou de beste lengte hebben.
 
 ## Job Stories
-* Wanneer ik... wil ik... zodat ik...
+* Wanneer ik de matching-app gebruik, wil ik mensen tegenkomen die ongeveer even lang zijn als ik, zodat ik me niet groot of klein voel.
+
+* Wanneer ik de matching-app gebruik, wil ik mensen vinden die groter zijn dan ik, zodat ik mij veilig voel.
+
+* Wanneer ik met iemand match, wil ik meer informatie kunnen zien dan alleen een lengte, zodat ik niet op basis van een ding verder contact op zoek.
+
+* Wanneer ik met iemand match, wil ik met die persoon kunnen chatten, zodat ik die persoon kan leren kennen.
+
+* Wanneer ik start met matchen, wil ik kort iets over mijzelf kunnen vertellen los van mijn lengte, zodat ik mijzelf kan onderscheiden van de rest.
+
+* Wanneer ik met mensen ben gematched, wil ik een overzicht hebben van deze mensen, zodat ik contact kan opnemen met deze mensen.
 
 ## Requirements list
 
 ## Target audience
 
-## Wirefram
+## Wireframe
