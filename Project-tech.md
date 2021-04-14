@@ -25,6 +25,8 @@ Mijn concept is een matching-app die mensen gaat matchen op basis van lengte. Je
 
 * Wanneer ik met mensen ben gematched, wil ik een overzicht hebben van deze mensen, zodat ik contact kan opnemen met deze mensen.
 
+* Wanneer ik de matching-app gebruik, wil ik kunnen filteren op lengte, zodat ik de persoon met de juist lengte voor mij kan vinden.
+
 ## Requirements list
 
 ## Target audience
