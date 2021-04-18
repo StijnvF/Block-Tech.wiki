@@ -1,1 +1,1 @@
-Welcome to the project Techt Wiki.
+Welcome to the project Tech Wiki.
