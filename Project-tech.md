@@ -32,7 +32,7 @@ Ik wil verder werken met de laatste job story.
 ## Requirements list
 
 * Account
-* Form (naam, lengte, leeftijd, etc.)
+* Form/registreren (naam, lengte, leeftijd, etc.)
 * Inloggen en uitloggen
 * Account verwijderen
 
