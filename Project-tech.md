@@ -15,8 +15,6 @@ Mijn concept is een matching-app die mensen gaat matchen op basis van lengte. Je
 ## Job Stories
 * Wanneer ik de matching-app gebruik, wil ik mensen tegenkomen die ongeveer even lang zijn als ik, zodat ik me niet groot of klein voel.
 
-* Wanneer ik de matching-app gebruik, wil ik mensen vinden die groter zijn dan ik, zodat ik mij veilig voel.
-
 * Wanneer ik met iemand match, wil ik meer informatie kunnen zien dan alleen een lengte, zodat ik niet op basis van een ding verder contact op zoek.
 
 * Wanneer ik met iemand match, wil ik met die persoon kunnen chatten, zodat ik die persoon kan leren kennen.
@@ -27,15 +25,16 @@ Mijn concept is een matching-app die mensen gaat matchen op basis van lengte. Je
 
 * Wanneer ik de matching-app gebruik, wil ik kunnen filteren op lengte, zodat ik de persoon met de juist lengte voor mij kan vinden.
 
+* Wanneer ik de matching-app gebruik, wil ik ingelogd zijn of kunnen inloggen, zodat ik makkelijk verder kan gaan met opgeslagen account gegevens.
+
 Ik wil verder werken met de laatste job story.
 
 ## Requirements list
 
 * Account
 * Form (naam, lengte, leeftijd, etc.)
-* Pictures
-* Wel/niet accepteren
-* chat functie
+* Inloggen en uitloggen
+* Account verwijderen
 
 ## Target audience
 De doelgroep is heel breed. Deze matching-app kan eigenlijk voor iedereen zijn die opzoek is naar gezelschap. Mensen die een partner zoeken of mensen die gewoon op zoek zijn naar een praatje of wat vrienden zijn allemaal welkom.
