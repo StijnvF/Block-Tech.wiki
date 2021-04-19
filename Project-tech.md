@@ -25,7 +25,7 @@ Mijn concept is een matching-app die mensen gaat matchen op basis van lengte. Je
 
 * Wanneer ik de matching-app gebruik, wil ik kunnen filteren op lengte, zodat ik de persoon met de juist lengte voor mij kan vinden.
 
-* Wanneer ik de matching-app gebruik, wil ik ingelogd zijn of kunnen inloggen of een account aanmaken, zodat ik makkelijk verder kan gaan met opgeslagen account gegevens.
+* Wanneer ik de matching-app gebruik, wil ik ingelogd zijn, kunnen inloggen of een account aanmaken, zodat ik makkelijk verder kan gaan met opgeslagen account gegevens.
 
 Ik wil verder werken met de laatste job story.
 
