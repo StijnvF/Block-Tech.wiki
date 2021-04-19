@@ -33,5 +33,5 @@ Ik wil verder werken met de laatste job story.
 De doelgroep is heel breed. Deze matching-app kan eigenlijk voor iedereen zijn die opzoek is naar gezelschap. Mensen die een partner zoeken of mensen die gewoon op zoek zijn naar een praatje of wat vrienden zijn allemaal welkom.
 
 ## Wireframe
-![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/iPhone%20X%2C%20XS%2C%2011%20Pro%20%E2%80%93%201.jpg)
-![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/iPhone%20X%2C%20XS%2C%2011%20Pro%20%E2%80%93%202.jpg)
+![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/wireframe%20registreren.jpg)
+![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/wireframe.jpg)
