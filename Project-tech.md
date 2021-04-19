@@ -30,7 +30,7 @@ Ik wil verder werken met de laatste job story.
 * Wachtwoord wijzigen
 
 ## Target audience
-De doelgroep is heel breed. Deze matching-app kan eigenlijk voor iedereen zijn die opzoek is naar gezelschap. Mensen die een partner zoeken of mensen die gewoon op zoek zijn naar een praatje of wat vrienden zijn allemaal welkom.
+De doelgroep is heel breed. Deze matching-app kan eigenlijk voor iedereen zijn die opzoek is naar gezelschap. Mensen die een partner zoeken of mensen die gewoon op zoek zijn naar een praatje of wat vrienden. Iedereen is welkom.
 
 ## Wireframe
 ![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/wireframe%20registreren.jpg)
