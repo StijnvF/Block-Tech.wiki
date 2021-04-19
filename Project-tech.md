@@ -10,21 +10,13 @@ De tutorial heeft van de terminal was goed om te doen. Op deze manier kon ik de 
 Bij de license ben ik voor MIT gegaan. Dit omdat hij kort en makkelijk is maar nog steeds doeltreffend. Ook kan iedereen alles doen zolang ze maar een kopie van de license toevoegen. 
 
 ## Concept
-Mijn concept is een matching-app die mensen gaat matchen op basis van lengte. Je kan op deze manier op zoek gaan naar vrienden of een partner die voor jou de beste lengte hebben.
+Mijn concept is een matching-app die mensen gaat matchen op basis van favoriete keuken. Dus als ik heel erg van Italiaans eten hou dan word ik gematched met iemand die daar ook veel van houdt.
 
 ## Job Stories
-* Wanneer ik de matching-app gebruik, wil ik mensen tegenkomen die ongeveer even lang zijn als ik, zodat ik me niet groot of klein voel.
-
-* Wanneer ik met iemand match, wil ik meer informatie kunnen zien dan alleen een lengte, zodat ik niet op basis van een ding verder contact op zoek.
-
+* Wanneer ik met iemand match, wil ik meer informatie kunnen zien dan alleen de favoriete keuken, zodat ik niet op basis van een ding verder contact op zoek.
 * Wanneer ik met iemand match, wil ik met die persoon kunnen chatten, zodat ik die persoon kan leren kennen.
-
-* Wanneer ik start met matchen, wil ik kort iets over mijzelf kunnen vertellen los van mijn lengte, zodat ik mijzelf kan onderscheiden van de rest.
-
-* Wanneer ik met mensen ben gematched, wil ik een overzicht hebben van deze mensen, zodat ik contact kan opnemen met deze mensen.
-
-* Wanneer ik de matching-app gebruik, wil ik kunnen filteren op lengte, zodat ik de persoon met de juist lengte voor mij kan vinden.
-
+* Wanneer ik de matching-app gebruik, wil ik mensen tegenkomen die het zelfde lekker vinden, zodat wij een overeenkomst hebben.
+* Wanneer ik 
 * Wanneer ik de matching-app gebruik, wil ik ingelogd zijn, kunnen inloggen of een account aanmaken, zodat ik makkelijk verder kan gaan met opgeslagen account gegevens.
 
 Ik wil verder werken met de laatste job story.
