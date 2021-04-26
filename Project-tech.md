@@ -17,17 +17,17 @@ Mijn concept is een matching-app die mensen gaat matchen op basis van hun favori
 * Wanneer ik met iemand match, wil ik met die persoon kunnen chatten, zodat ik die persoon kan leren kennen.
 * Wanneer ik de matching-app gebruik, wil ik mensen tegenkomen die het zelfde lekker vinden, zodat wij een overeenkomst hebben.
 * Wanneer ik 
-* Wanneer ik de matching-app gebruik, wil ik ingelogd zijn, kunnen inloggen of een account aanmaken, zodat ik makkelijk verder kan gaan met opgeslagen account gegevens.
+* Wanneer ik de matching-app gebruik, wil ik ingelogd zijn, kunnen inloggen of een account aanmaken, zodat ik makkelijk verder kan gaan met opgeslagen 
+* Wanneer ik de matching-app gebruik, wil ik mijn profiel kunnen maken en aanpassen, zodat ik duidelijk kan maken wie ik ben.
+account gegevens.
 
 Ik wil verder werken met de laatste job story.
 
 ## Requirements list
 
 * Account
-* Form/registreren (naam, lengte, leeftijd, etc.)
-* Inloggen en uitloggen
-* Account verwijderen
-* Wachtwoord wijzigen
+* Form -> naam, leeftijd, email etc...
+* Mogelijkheid om je gegeven aan te passen
 
 ## Target audience
 De doelgroep is heel breed. Deze matching-app kan eigenlijk voor iedereen zijn die opzoek is naar gezelschap. Mensen die een partner zoeken of mensen die gewoon op zoek zijn naar een praatje of wat vrienden. Iedereen is welkom.
