@@ -29,3 +29,8 @@ Bij laag drie gaat het om de JavaScript, dit kan je applicatie verbeteren maar j
 Bronnen: Tse, T. (2017, 15 februari). What is Progressive Enhancement and Why Should You Care? Shopify. https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
 
 Wikipedia contributors. (2021, 8 februari). Progressive enhancement. Wikipedia. https://en.wikipedia.org/wiki/Progressive_enhancement
+
+# Week 1
+
+## Codeplan
+### Alleen HTML
