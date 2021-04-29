@@ -34,3 +34,6 @@ Wikipedia contributors. (2021, 8 februari). Progressive enhancement. Wikipedia. 
 
 ## Codeplan
 ### Alleen HTML
+![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/iPhone%20X%2C%20XS%2C%2011%20Pro%20%E2%80%93%208.jpg)
+
+Met Alleen HTML gaat het om de functionaliteit. Ook al ziet het geheel er niet goed werkt het wel. Het fomulier kan is zijn geheel ingevuld worden en moet werken zonder client side JavaScript.
