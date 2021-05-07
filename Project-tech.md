@@ -40,3 +40,14 @@ De doelgroep is heel breed. Deze matching-app kan eigenlijk voor iedereen zijn d
 # Week 2
 
 Ik heb de Git tutorial gevolgd, ik snap git in de terminal nu nog weer wat beter. Git add . en Git commit -m zitten er nu goed in. Het voelt niet meer onoverzichtelijk om op deze manier mijn GitHub bij te houden. Sterker nog het voelt nu sneller en makkelijker om op deze manier te werk te gaan.
+
+# week 3
+
+## Dev enviroment
+
+Een goeie omgeving om in te werken is uiteraard heel belangrijk. Een aantal dingen zijn voor mij een must om een goeie werk omgeving te hebben. Om lekker te kunnen werken heb ik het liefst twee of meer beeldschermen en een mechanisch toetsenbord. De omgeving is natuurlijk ook van invloed en ik heb die graag rustig en georganiseerd. 
+
+### Code Editor
+Ik gebruik Visual Studio Code. Deze editor gebruik ik al vanaf mij eerste keer code met internetstandaarden, toen vond ik atom er niet fijn uit zien en vond ik VS code en hier ben ik voor gegaan en bij gebleven. Ook is het fijn dat je er veel aan kan customizen. Eerst deed ik dit nog niet veel maar inmiddels heb ik wat dingen aangepast waardoor het werken met dit programma nog lekkerder gaat.
+
+
