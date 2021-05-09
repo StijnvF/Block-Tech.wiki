@@ -58,4 +58,7 @@ De laatste tijd heb ik veel gekeken naar verschillende themes. Ik heb bijvoorbee
 
 Er zijn ongelofelijk veel plugins om je workflow te verbeteren. Ik ben hier nog helemaal niet diep in gesprongen maar er is wel een plugin waar ik veel gebruik van maak. Dit is de live server optie. Met behulp van deze plugin runt er een live server die gekoppeld is aan bijvoorbeeld je html, en deze update dan automatisch.
 
+## Linters & Fromatters
+Ik heb deze week eslint geinstalleerd in mijn VS Code, en de het bijbehorende eslintrc.js bestand aangemaakt. Er zijn een aantal dingen heel handig aan een linter. Zo laat deze linter weten als er een error is in je code en deze dus niet zou werken. Ook zorgt het er voor dat je code meer consistent is dit zorgt er voor dat je code beter leesbaar is. Voor andere is het nu makkelijker om jouw code te lezen, en dit is natuurlijk heel fijn als je gaat samenwerken aan een project. Als formatter heb ik eigenlijk altijd beautify gebruikt. Deze format dus als het waren je HTML en CSS bestanden zodat al je tabjes en spaties netjes staan. En ook dit voegt weer flink toe aan nette en overzichtelijke code. Ik heb ook nog naar prettier gekeken alleen vind wil ik deze niet gaan gebruiken omdat deze meteen na het opslaan van je bestand begint met formatten. Bij beautify kan ik beter zelf bepalen wanneer ik dit doe en dat vind ik persoonlijk fijner.
+
 
