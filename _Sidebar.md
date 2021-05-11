@@ -1,6 +1,7 @@
 ## Frontend
 * [progressive enhancement](https://github.com/StijnvF/Block-Tech/wiki/Progressive-enhancement) 
 * [Codeplan](https://github.com/StijnvF/Block-Tech/wiki/Codeplan)
+* [Scope](https://github.com/StijnvF/Block-Tech/wiki/Scope)
 
 ## Backend
 * [Templating Engine](https://github.com/StijnvF/Block-Tech/wiki/Templating-engine)
