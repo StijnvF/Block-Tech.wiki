@@ -12,7 +12,7 @@ Progressive enhancement is een ontwikkelingsbenadering, geen technologiekeuze.
 Met Progressive enhancement wordt er in drie lagen gewerkt. Allereest is er de HTML laag. Losse HTML zal gewoon werken als je een verouderde browser hebt of als je JavaScript uit staat.
 De tweede laag bestaat uit CSS. Als de browser bepaalde stukken CSS niet begrijpt dan zal hij deze simpelweg negeren, dit is makkelijk en het betekent dus dat je zo ver kan gaan met CSS als je wilt.
 Bij laag drie gaat het om de JavaScript, dit kan je applicatie verbeteren maar je moet er goed bij nadenken. Alle hoofdfunctionaliteiten van je applicatie moeten namelijk ook gewoon werken zonder JavaScript.
-
+![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/partners_blog_progressive_enhancement_javascript.webp)
 ### Core principes
 * Bsisinhoud (content) moet toegankelijk zijn in iedere browser.
 * Basisfunctionaliteiten moeten toegankelijk zijn in iedere browser.
