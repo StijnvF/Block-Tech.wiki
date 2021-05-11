@@ -4,6 +4,7 @@
 * [Scope](https://github.com/StijnvF/Block-Tech/wiki/Scope)
 * [Context](https://github.com/StijnvF/Block-Tech/wiki/Context)
 * [Hoisting](https://github.com/StijnvF/Block-Tech/wiki/Hoisting)
+* [Hoisting](https://github.com/StijnvF/Block-Tech/wiki/Closures)
 
 ## Backend
 * [Templating Engine](https://github.com/StijnvF/Block-Tech/wiki/Templating-engine)
