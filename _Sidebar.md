@@ -4,4 +4,6 @@
 
 ## Backend
 * [Templating Engine](https://github.com/StijnvF/Block-Tech/wiki/Templating-engine)
+
 ## Project-tech
+* ![https://github.com/StijnvF/Block-Tech/wiki/Concept-&-Job-stories-&-Requirements](Concept & Job-stories & Requirements)
