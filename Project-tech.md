@@ -1,4 +1,4 @@
-# Week 1
+
 
 ## Git en Github
 Ik ben helemaal nieuw met Git. Alle kennis die ik heb van Github heb ik eerder dit jaar opgedaan bij frontend 2. Het lezen van de stof over Git en Github hebben mij meer inzicht gegeven in hoe beide werken, en ook hoe ze samenwerken. Het is gelukt om een repo op te zetten met de benodigde dingen. 
