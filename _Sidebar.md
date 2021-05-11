@@ -3,6 +3,7 @@
 * [Codeplan](https://github.com/StijnvF/Block-Tech/wiki/Codeplan)
 * [Scope](https://github.com/StijnvF/Block-Tech/wiki/Scope)
 * [Context](https://github.com/StijnvF/Block-Tech/wiki/Context)
+* [Hoisting](https://github.com/StijnvF/Block-Tech/wiki/Hoisting)
 
 ## Backend
 * [Templating Engine](https://github.com/StijnvF/Block-Tech/wiki/Templating-engine)
