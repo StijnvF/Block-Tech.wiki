@@ -7,5 +7,5 @@
 
 ## Project-tech
 * [Concept & Job stories & Requirements](https://github.com/StijnvF/Block-Tech/wiki/Concept-&-Job-stories-&-Requirements)
-*
+* ![https://github.com/StijnvF/Block-Tech/wiki/DEV-environment](DEV Environment)
 * [Linters & Formatters](https://github.com/StijnvF/Block-Tech/wiki/Linters-&-Formatters)
