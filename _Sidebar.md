@@ -6,12 +6,12 @@
 * [Hoisting](https://github.com/StijnvF/Block-Tech/wiki/Hoisting)
 * [Hoisting](https://github.com/StijnvF/Block-Tech/wiki/Closures)
 
-## Backend
-* [Templating Engine](https://github.com/StijnvF/Block-Tech/wiki/Templating-engine)
-
 ## Project-tech
 * [Concept & Job stories & Requirements](https://github.com/StijnvF/Block-Tech/wiki/Concept-&-Job-stories-&-Requirements)
 * [Design & Styling](https://github.com/StijnvF/Block-Tech/wiki/Design-&-Styling)
 * [Git strategy](https://github.com/StijnvF/Block-Tech/wiki/Git-strategy)
 * [DEV Environment](https://github.com/StijnvF/Block-Tech/wiki/DEV-environment)
 * [Linters & Formatters](https://github.com/StijnvF/Block-Tech/wiki/Linters-&-Formatters)
+
+## Backend
+* [Templating Engine](https://github.com/StijnvF/Block-Tech/wiki/Templating-engine)
