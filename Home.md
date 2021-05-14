@@ -1,14 +1,14 @@
-Welcome to my project Tech Wiki.
+## Welcome to my project Tech Wiki.
 
 
-## Project-tech
+# Project-tech
 * [Concept & Job stories & Requirements](https://github.com/StijnvF/Block-Tech/wiki/Concept-&-Job-stories-&-Requirements)
 * [Design & Styling](https://github.com/StijnvF/Block-Tech/wiki/Design-&-Styling)
 * [Git strategy](https://github.com/StijnvF/Block-Tech/wiki/Git-strategy)
 * [DEV Environment](https://github.com/StijnvF/Block-Tech/wiki/DEV-environment)
 * [Linters & Formatters](https://github.com/StijnvF/Block-Tech/wiki/Linters-&-Formatters)
 
-## Frontend
+# Frontend
 * [Progressive enhancement](https://github.com/StijnvF/Block-Tech/wiki/Progressive-enhancement) 
 * [Codeplan](https://github.com/StijnvF/Block-Tech/wiki/Codeplan)
 * [Scope](https://github.com/StijnvF/Block-Tech/wiki/Scope)
@@ -16,5 +16,5 @@ Welcome to my project Tech Wiki.
 * [Hoisting](https://github.com/StijnvF/Block-Tech/wiki/Hoisting)
 * [Closures](https://github.com/StijnvF/Block-Tech/wiki/Closures)
 
-## Backend
+# Backend
 * [Templating Engine](https://github.com/StijnvF/Block-Tech/wiki/Templating-engine)
