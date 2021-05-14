@@ -6,7 +6,7 @@
 * [Linters & Formatters](https://github.com/StijnvF/Block-Tech/wiki/Linters-&-Formatters)
 
 ## Frontend
-* [progressive enhancement](https://github.com/StijnvF/Block-Tech/wiki/Progressive-enhancement) 
+* [Progressive enhancement](https://github.com/StijnvF/Block-Tech/wiki/Progressive-enhancement) 
 * [Codeplan](https://github.com/StijnvF/Block-Tech/wiki/Codeplan)
 * [Scope](https://github.com/StijnvF/Block-Tech/wiki/Scope)
 * [Context](https://github.com/StijnvF/Block-Tech/wiki/Context)
