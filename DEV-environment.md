@@ -9,6 +9,9 @@ Ik gebruik Visual Studio Code. Deze editor gebruik ik al vanaf mij eerste keer c
 
 De laatste tijd heb ik veel gekeken naar verschillende themes. Ik heb bijvoorbeeld het Material Theme geinstalleerd bij dit thema vind ik de kleuren overzichtelijk maar niet te heftig. Er zitten namelijk ook wat thema's bij die helemaal niet prettig zijn om lange tijd naar te kijken. Wat ik ook heb aangepast is de groote van mij tab inplaats van 4 spaties is die nu 2 spaties. Dit maakt het geheel voor mij veel overzichtelijker.
 
+Dit is een foto van hoe mijn VS Coder er nu uit ziet.
+![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/Screen%20Shot%202021-05-14%20at%2016.30.51.png)
+
 **Plugins**
 
 Er zijn ongelofelijk veel plugins om je workflow te verbeteren. Ik ben hier nog helemaal niet diep in gesprongen maar er is wel een plugin waar ik veel gebruik van maak. Dit is de live server optie. Met behulp van deze plugin runt er een live server die gekoppeld is aan bijvoorbeeld je html, en deze update dan automatisch.
