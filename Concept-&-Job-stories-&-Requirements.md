@@ -25,7 +25,9 @@ Ik wil verder werken met de laatste job story.
 
 * Account
 * Form -> naam, leeftijd, email etc...
-* Mogelijkheid om je gegeven aan te passen
+* Account pagina
+* Start pagina --> wat moet je doen
+* Eventueel mogelijkheid om je gegeven aan te passen
 
 ## Target audience
 De doelgroep is heel breed. Deze matching-app kan eigenlijk voor iedereen zijn die opzoek is naar gezelschap. Mensen die een partner zoeken of mensen die gewoon op zoek zijn naar een praatje of wat vrienden. Iedereen is welkom.
