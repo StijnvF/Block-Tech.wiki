@@ -17,7 +17,7 @@ Mijn concept is een matching-app die mensen gaat matchen op basis van hun favori
 * Wanneer ik 
 * Wanneer ik de matching-app gebruik, wil ik ingelogd zijn, kunnen inloggen of een account aanmaken, zodat ik makkelijk verder kan gaan met opgeslagen 
 * Wanneer ik de matching-app gebruik, wil ik mijn profiel kunnen maken en aanpassen, zodat ik duidelijk kan maken wie ik ben.
-account gegevens.
+
 
 Ik wil verder werken met de laatste job story.
 
