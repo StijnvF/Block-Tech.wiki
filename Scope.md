@@ -39,5 +39,18 @@ sayHi(); // "Hello!"
 Block scope gaat over je code binnen in de curly brackets. `Let` en `Const` zijn block scoped, dit houdt in dat de variabele die zij declairen alleen beschikbaar zijn in dat blok code. Blocks met `if`, `for` of `while` maken hun eigen scope en daarom zullen de variabelen die worden aangegeven met `let` en `const` alleen beschikbaar zijn binnen dat blok code.
 
 ```JS
+if (true) {
+    // this 'if' conditional block doesn't create a scope
 
+    // name is in the global scope because of the 'var' keyword
+    var name = 'Hammad';
+    // likes is in the local scope because of the 'let' keyword
+    let likes = 'Coding';
+    // skills is in the local scope because of the 'const' keyword
+    const skills = 'JavaScript and PHP';
+}
+
+console.log(name); // logs 'Hammad'
+console.log(likes); // Uncaught ReferenceError: likes is not defined
+console.log(skills); // Uncaught ReferenceError: skills is not defined
 ```
