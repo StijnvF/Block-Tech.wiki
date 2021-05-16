@@ -21,15 +21,6 @@ logName(); // logs 'Stijn'
 ### Local scope
 Variables die in een function staan zitten in de local scope. Deze variables zijn alleen beschikbaar binnen deze functie. Dit betekend dat de namen van deze variables ook hergebruikt kunnen worden in ander functies.
 
-```JS
-function sayHi(){
-    var msg = "Hello!";
-    console.log(msg);
-}
-console.log(msg); // error: msg not defined
-sayHi(); // "Hello!"
-```
-
 **Function scope**
 
 De Function scope is alles binnen een specifieke function. Als je een variabele hebt in een functie dan is deze alleen beschikbaar binnen die functie. Als deze probeert aan te spreken buiten deze functie dan krijg je een error.
