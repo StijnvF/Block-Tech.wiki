@@ -19,3 +19,8 @@ logName(); // logs 'Stijn'
 ```
 
 ### Local scope
+Variables die in een function staan zitten in de local scope. Deze variables zijn alleen beschikbaar binnen deze functie. Dit betekend dat de namen van deze variables ook hergebruikt kunnen worden in ander functies.
+
+```JS
+
+```
