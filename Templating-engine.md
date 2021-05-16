@@ -1,7 +1,5 @@
 # Templating engine
 
-### Wat is een templating engine
-
 
 ### Onderzoek en conclusie
 Ik heb onderzoek gedaan naar verschillende templating engines. Ik heb uiteindelijk gekozen voor EJS en dat heeft met een aantal dingen te maken. 
