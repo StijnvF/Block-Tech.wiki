@@ -33,3 +33,5 @@ function sayHi(){
 console.log(message); // error: message not defined
 sayHi(); // "Hello!"
 ```
+
+**Block scope**
