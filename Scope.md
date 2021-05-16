@@ -7,6 +7,7 @@ In Javascript zijn er twee soorten scope
 * Global scope
 * Local scope
 
+### Global scope
 De scope is standaard global . Binnen een javascript bestand is er maar een global scope. Alles wat in de global scope staat is overal in dat bestand beschikbaar.
 
 ```JS
@@ -16,3 +17,5 @@ function logName() {
 }
 logName(); // logs 'Stijn'
 ```
+
+### Local scope
