@@ -6,6 +6,7 @@ De tutorial heeft van de terminal was goed om te doen. Op deze manier kon ik de 
 
 ## License
 Bij de license ben ik voor MIT gegaan. Dit omdat hij kort en makkelijk is maar nog steeds doeltreffend. Ook kan iedereen alles doen zolang ze maar een kopie van de license toevoegen. Ik heb ook nog naar GNU gekeken, deze license is uitgebreider en heeft daardoor wat meer haken en ogen. Ook is hierdoor juist weer wat meer mogelijk. Alleen is voor dit vrij 'simpele' school project de MIT license meer dan genoeg.
+[License](https://github.com/StijnvF/Block-Tech/blob/main/LICENSE)
 
 ## Concept
 Mijn concept is een matching-app die mensen gaat matchen op basis van hun favoriete keuken. Dus als ik heel erg van Italiaans eten hou dan word ik gematched met iemand die daar ook veel van houdt, of juist net met iemand die hier niet van houdt. Het is maar net hoe jij het wilt.
