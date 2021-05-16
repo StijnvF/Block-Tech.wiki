@@ -11,12 +11,8 @@ De scope is standaard global . Binnen een javascript bestand is er maar een glob
 
 ```JS
 var name = 'Stijn';
-
-console.log(name); // logs 'Stijn'
-
 function logName() {
     console.log(name); // 'name' is accessible here and everywhere else
 }
-
 logName(); // logs 'Stijn'
 ```
