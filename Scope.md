@@ -35,3 +35,9 @@ sayHi(); // "Hello!"
 ```
 
 **Block scope**
+
+Block scope gaat over je code binnen in de curly brackets. `Let` en `Const` zijn block scoped, dit houdt in dat de variabele die zij declairen alleen beschikbaar zijn in dat blok code. Blocks met `if`, `for` of `while` maken hun eigen scope en daarom zullen de variabelen die worden aangegeven met `let` en `const` alleen beschikbaar zijn binnen dat blok code.
+
+```JS
+
+```
