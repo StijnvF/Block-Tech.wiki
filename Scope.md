@@ -29,3 +29,11 @@ function sayHi(){
 console.log(msg); // error: msg not defined
 sayHi(); // "Hello!"
 ```
+
+**Function scope**
+
+De Function scope is alles binnen een specifieke function. Als je een variabele hebt in een functie dan is deze alleen beschikbaar binnen die functie. Als deze probeert aan te spreken buiten deze functie dan krijg je een error.
+
+```JS
+
+```
