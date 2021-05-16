@@ -36,3 +36,6 @@ De doelgroep is heel breed. Deze matching-app kan eigenlijk voor iedereen zijn d
 ## Wireframe
 ![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/wireframe%20registreren.jpg)
 ![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/wireframe.jpg)
+
+## Bronnen
+* Choose an open source license. (z.d.). Choose a License. Geraadpleegd op 22 april 2021, van https://choosealicense.com/
