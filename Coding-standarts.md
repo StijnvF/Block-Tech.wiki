@@ -10,11 +10,10 @@ Omdat ik aan het begin van dit project nog niet echt bezig was met hoe mijn code
 
 # Refactor
 
-### 1
+### Refactor 1
 **Before**
 ```JS
 app.post('/toevoegen', (req, res) => {
-  // console.log(req.body)
   let profile ={firstname: req.body.firstname, lastname: req.body.lastname, leeftijd: req.body.leeftijd, keuken: req.body.keuken}
   users.push(profile)
   res.render('profile', {title: 'succesfully added profile' , profile, editing:true});
@@ -24,7 +23,6 @@ app.post('/toevoegen', (req, res) => {
 **After**
 ```JS
 app.post('/toevoegen', (req, res) => {
-  // console.log(req.body)
   let profile ={firstname: req.body.firstname, lastname: req.body.lastname, leeftijd: req.body.leeftijd, keuken: req.body.keuken}
   users.push(profile)
   res.render('profile', {
@@ -33,5 +31,28 @@ app.post('/toevoegen', (req, res) => {
     editing:true});
 });
 ```
+Bij de res.render in mijn server.js geef ik wat dingen mee. eerst stonden deze allemaal achter elkaar wat het onoverzichtelijker maakt. Nu ik een aantal enters heb gebruikt kan ik meteen zien wat waar bij hoort.
 
+### Refactor 2
+**Before**
+```JS
+app.get('/profile', (req, res) => {
+  res.render('profile', {loggedIn: true, username: 'WoeStijn', users}); 
+});
+```
+**After**
+```JS
+app.get('/profile', (req, res) => {
+  res.render('profile', {users});
+});
+```
+Op sommige plekken had ik nog wat code staan die ik niet meer gebruikte of nooit had gebruikt. Dit heb ik dus verwijdert. Als ik deze code ooit nog nodig zou hebben staat dit natuurlijk ook nog op mijn GitHub.
+
+### Refactor 3
+
+Voor geen duidelijke reden waren de tabjes in dit bestand helemaal naar rechts geschoven, hierdoor verloor ik het overzicht makkelijker. Dit heb ik in zijn geheel terug geschoven en nu is het weer veel beter te volgen.
+
+### Refactor 4
+
+Ik heb vaak moeite met de namen van mijn variabelen, Nu kwam ik er ook achter dat ik dezelfde naam had gebruikt voor 2 verschillende dingen. Hierdoor begreep ik ook even niet meer wat ik aan het doen was. Dit heb ik natuurlijk meteen veranderd.
 
