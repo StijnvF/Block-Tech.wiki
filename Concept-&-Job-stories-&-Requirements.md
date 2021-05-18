@@ -16,8 +16,8 @@ Mijn concept is een matching-app die mensen gaat matchen op basis van hun favori
 * Wanneer ik met iemand match, wil ik met die persoon kunnen chatten, zodat ik die persoon kan leren kennen.
 * Wanneer ik de matching-app gebruik, wil ik mensen tegenkomen die het zelfde lekker vinden, zodat wij een overeenkomst hebben.
 * Wanneer ik 
-* Wanneer ik de matching-app gebruik, wil ik ingelogd zijn, kunnen inloggen of een account aanmaken, zodat ik makkelijk verder kan gaan met opgeslagen 
-* Wanneer ik de matching-app gebruik, wil ik mijn profiel kunnen maken en aanpassen, zodat ik duidelijk kan maken wie ik ben.
+* Wanneer ik de matching-app gebruik, wil ik ingelogd zijn, kunnen inloggen of een account aanmaken, zodat ik makkelijk verder kan gaan met opgeslagen gegevens.
+* Wanneer ik de matching-app gebruik, wil ik mijn profiel kunnen aanmaken en aanpassen, zodat ik duidelijk kan maken wie ik ben en wat ik leuk vind.
 
 
 Ik wil verder werken met de laatste job story.
