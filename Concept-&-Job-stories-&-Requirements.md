@@ -26,7 +26,7 @@ Ik wil verder werken met de laatste job story.
 
 * Account
 * Form -> naam, leeftijd, email etc...
-* Account pagina
+* profiel pagina
 * Start pagina --> wat moet je doen
 * Eventueel mogelijkheid om je gegeven aan te passen
 
