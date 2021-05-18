@@ -72,3 +72,7 @@ app.post('/toevoegen', (req, res) => {
 ```
 Ik heb vaak moeite met de namen van mijn variabelen, Nu kwam ik er ook achter dat ik dezelfde naam had gebruikt voor 2 verschillende dingen. Hierdoor begreep ik ook even niet meer wat ik aan het doen was. Dit heb ik natuurlijk meteen veranderd. Je ziet dat ik hier de Profile in mijn app.post heb veranderd naar toevoegen. Dit omdat dit niet dezelfde Profile is die je later ook ziet terug komen.
 
+### Refactor 5
+
+Als het om commenten gaat moet ik hier voor mijzelf nog een goede standaard in vinden. Soms comment ik juist bij elk klein dingetje, en een andere keer comment ik bij maar één ding op een hele pagina. Ik moet mijzelf gaan aanleren dat ik comments gebruikt bij dingen die redelijk 'lastig' zijn en wat uitleg kunnen gebruiken.
+
