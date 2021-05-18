@@ -4,7 +4,7 @@
 * [Git strategy](https://github.com/StijnvF/Block-Tech/wiki/Git-strategy)
 * [DEV Environment](https://github.com/StijnvF/Block-Tech/wiki/DEV-environment)
 * [Linters & Formatters](https://github.com/StijnvF/Block-Tech/wiki/Linters-&-Formatters)
-* [Coding standarts](https://github.com/StijnvF/Block-Tech/wiki/Refactor)
+* [Coding standarts](https://github.com/StijnvF/Block-Tech/wiki/Coding-standarts)
 * [Deplyment](https://github.com/StijnvF/Block-Tech/wiki/Deployment)
 
 ## Frontend
