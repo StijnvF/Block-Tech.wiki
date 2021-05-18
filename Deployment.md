@@ -1,0 +1,1 @@
+Het deployen van een applicatie is kort gezegd
