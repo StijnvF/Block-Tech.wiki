@@ -49,6 +49,13 @@ app.get('/profile', (req, res) => {
 Op sommige plekken had ik nog wat code staan die ik niet meer gebruikte of nooit had gebruikt. Dit heb ik dus verwijdert. Als ik deze code ooit nog nodig zou hebben staat dit natuurlijk ook nog op mijn GitHub.
 
 ### Refactor 3
+**Before**
+
+![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/Screen%20Shot%20Refactor%203%20before.png)
+
+**After**
+
+![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/Screen%20Shot%20Refactor%203%20after.png)
 
 Voor geen duidelijke reden waren de tabjes in dit bestand helemaal naar rechts geschoven, hierdoor verloor ik het overzicht makkelijker. Dit heb ik in zijn geheel terug geschoven en nu is het weer veel beter te volgen.
 
