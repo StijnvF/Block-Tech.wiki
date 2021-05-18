@@ -53,6 +53,22 @@ Op sommige plekken had ik nog wat code staan die ik niet meer gebruikte of nooit
 Voor geen duidelijke reden waren de tabjes in dit bestand helemaal naar rechts geschoven, hierdoor verloor ik het overzicht makkelijker. Dit heb ik in zijn geheel terug geschoven en nu is het weer veel beter te volgen.
 
 ### Refactor 4
+**Before**
+```JS
+app.post('/profile', (req, res) => {
+  let profile ={firstname: req.body.firstname, lastname: req.body.lastname, leeftijd: req.body.leeftijd, keuken: req.body.keuken}
+  users.push(profile)
+  res.render('profile', {title: 'succesfully added profile' , profile, editing:true});
+});
+```
 
-Ik heb vaak moeite met de namen van mijn variabelen, Nu kwam ik er ook achter dat ik dezelfde naam had gebruikt voor 2 verschillende dingen. Hierdoor begreep ik ook even niet meer wat ik aan het doen was. Dit heb ik natuurlijk meteen veranderd.
+**After**
+```JS
+app.post('/toevoegen', (req, res) => {
+  let profile ={firstname: req.body.firstname, lastname: req.body.lastname, leeftijd: req.body.leeftijd, keuken: req.body.keuken}
+  users.push(profile)
+  res.render('profile', {title: 'succesfully added profile' , profile, editing:true});
+});
+```
+Ik heb vaak moeite met de namen van mijn variabelen, Nu kwam ik er ook achter dat ik dezelfde naam had gebruikt voor 2 verschillende dingen. Hierdoor begreep ik ook even niet meer wat ik aan het doen was. Dit heb ik natuurlijk meteen veranderd. Je ziet dat ik hier de Profile in mijn app.post heb veranderd naar toevoegen. Dit omdat dit niet dezelfde Profile is die je later ook ziet terug komen.
 
