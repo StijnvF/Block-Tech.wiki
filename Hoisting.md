@@ -59,3 +59,7 @@ var expression = function() {
 
 ## Best practice
 Als je bugs wilt voorkomen dan is het goed om altijd alle variabelen boven aan de scope te declareren. Dit is dus ook de manier hoe JavaScript het doet.
+
+## Bronnen
+* Meghani, S. (2018, 31 mei). JavaScript Linting Tools Comparison - codeburst. Medium. https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49
+* Choose an open source license. (z.d.). Choose a License. Geraadpleegd op 22 april 2021, van https://choosealicense.com/
