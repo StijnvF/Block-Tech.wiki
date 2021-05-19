@@ -1,5 +1,3 @@
-
-
 ## Standaard gedrag
 
 Hoisting is JavaScript's standaard gedrag om alle declarations naar de bovenkant van de huidige scope te verplaatsen (bovenkant van huidige script of functie).
@@ -23,3 +21,19 @@ elem = document.getElementById("demo"); // Find an element
 elem.innerHTML = x;                     // Display x in the element
 ```
 
+## let en const
+
+`Let` en `const` worden ook gehoist (verplaatst naar de bovenkant van de code) maar zij worden niet gedigitaliseerd. Dit betekent dat de variabelen wel bekend zijn alleen kunnen ze niet gebruikt worden.
+
+Wanneer je een `let` gebruikt voordat deze gedeclareerd is zal resulteren in een `ReferenceError`
+
+```JS
+carName = "Volvo";
+let carName;
+```
+Wanneer je een const gebruikt voordat deze gedeclareerd is zal dit resulteren in een syntax error, dit betekent dat de code niet zal runnen.
+
+```JS
+carName = "Volvo";
+const carName;
+```
