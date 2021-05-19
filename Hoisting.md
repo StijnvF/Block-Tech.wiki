@@ -37,3 +37,6 @@ Wanneer je een const gebruikt voordat deze gedeclareerd is zal dit resulteren in
 carName = "Volvo";
 const carName;
 ```
+
+## Best practice
+Als je bugs wilt voorkomen dan is het goed om altijd alle variabelen boven aan de scope te declareren. Dit is dus ook de manier hoe JavaScript het doet.
