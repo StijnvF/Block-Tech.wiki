@@ -19,7 +19,7 @@ function makeFunc() {
 var myFunc = makeFunc();
 myFunc();
 ```
-Wat intessant is aan dit stukje code is dat de `displayName()` inner functie al returned uit de outer functie voor dat deze uitgevoerd is. Dit werkt dus omdat je closures heb in JavaScript. Een closure is een cobinait van een funcit en de lexical environment waarin de functie werd gedeclareerd. Deze omgeving bestaat uit alle locale variabele die in de scope waren op het moment dat closure was gemaakt.
+Wat intessant is aan dit stukje code is dat de `displayName()` inner functie al returned uit de outer functie voor dat deze uitgevoerd is. Dit werkt dus omdat je closures heb in JavaScript. Een closure is een combinatie van een functie en de lexical environment waarin de functie werd gedeclareerd. Deze omgeving bestaat uit alle locale variabele die in de scope waren op het moment dat closure was gemaakt.
 
 ## Bronnen
 * Closures - JavaScript | MDN. (2021, 27 april). Mozilla. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
