@@ -24,6 +24,23 @@ Bij laag drie gaat het om de JavaScript, dit kan je applicatie verbeteren maar j
 * Basis content is op deze manier altijd beschikbaar en daardoor dus voor iedereen toegankelijk. 
 * De content is geoptimaliseerd voor SEO's omdat de basis content altijd beschikbaar is.
 
+# Progessive enhancement in mijn applicatie
+### Alleen HTML
+Je kunt zien dat dit mijn applicatie is met alleen de HTML, het ziet er niet uit maar alles werkt nog steeds naar behoren.
+
+![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/Screen%20Shot%20PE%20HTML.png)
+
+### HTML + CSS
+Hier zie je dat de CSS is toegevoegd aan de HTML alles werk nog op dezelfde manier alleen is het geheel nu veel overzichtelijker en duidelijker.
+
+![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/Screenshot%20PE%20HTML%2BCSSpng.png)
+
+### HTML + CSS + JS
+Bij mijn JS heb ik het volgende gedaan. Om de form te editen gebruik ik nu nog een keer hetzelfde form alleen staat deze door middel van JS op display none. Wanneer je op de bewerken knop klikt dan krijg je deze form te zien en je profiel komt dan op display none te staan. Wanneer de JS dus uit staat krijg je het scenario wat je op de eerste foto hieronder ziet. Zowel je account als als het form om te bewerken is te zien. Met het invoeren van JS blijft dit dus mooi gescheiden van elkaar.
+
+![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/Screenshot%20PE%20HTML%2BCSS%2BJS.png)
+![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/Screenshot%20PE%20HTML%2BCSS%2BJS2.png)
+
 ### Bronnen:
 Bronnen: Tse, T. (2017, 15 februari). What is Progressive Enhancement and Why Should You Care? Shopify. https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
 
