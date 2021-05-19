@@ -23,6 +23,49 @@ Dit gebeurt heel veel in je browser. Wanneer je een console log doet met daarin 
 ### Function context
 Context in JavaScript is gerelateerd aan objecten. Het refereert naar het object binnen de functie die wordt gerunt. `This` refereert naar het object waar die functie in wordt uitgevoerd.
 
+### Voorbeelden
+```JS
+var person = {
+  firstName: "John",
+  lastName : "Doe",
+  id       : 5566,
+  fullName : function() {
+    return this.firstName + " " + this.lastName;
+  }
+};
+```
+* `this` refereert hier naar het object "person" en is person is hier dus de owner van this
+
+```JS
+var x = this;
+```
+* Wanneer `this` alleen word gebruikt is het global object de owner oftwel het window object
+
+```JS
+function myFunction() {
+  return this;
+}
+```
+* In een functie die standaart is de owner van `this` het global object, oftewel het window object.
+
+```JS
+"use strict";
+function myFunction() {
+  return this;
+}
+```
+* JavaScript `strict mode` staat niet toe dat er een default binding is. `this is dus undefined. 
+
+
+
+
+
+## Bronnen
+* Ahmed, H. (2019b, juli 8). Understanding Scope in JavaScript. Scotch. https://scotch.io/tutorials/understanding-scope-in-javascript
+* Witkowski, M. (2020, 16 januari). The many faces of `this` in javascript - Pragmatists. Medium. https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e
+* JavaScript this. (z.d.). W3c. Geraadpleegd op 17 mei 2021, van https://www.w3schools.com/js/js_this.asp
+
+
 
 
 
