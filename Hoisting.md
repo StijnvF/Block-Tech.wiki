@@ -31,11 +31,30 @@ Wanneer je een `let` gebruikt voordat deze gedeclareerd is zal resulteren in een
 carName = "Volvo";
 let carName;
 ```
-Wanneer je een const gebruikt voordat deze gedeclareerd is zal dit resulteren in een syntax error, dit betekent dat de code niet zal runnen.
+Wanneer je een `const` gebruikt voordat deze gedeclareerd is zal dit resulteren in een syntax error, dit betekent dat de code niet zal runnen.
 
 ```JS
 carName = "Volvo";
 const carName;
+```
+## Functie hoisting
+Functie decleraties zijn hoisted, en daarom beschikbaar als ze nodig zijn. belangrijk is dat je de functie declaratie gebruikt om er voor te zorgen dat het hoisted is. Wanneer je een funcitie expression gebruikt dan zal dit niet hoisted zijn.
+
+**Functie declaratie**
+```JS
+hoisted(); // Output: "This function has been hoisted."
+
+function hoisted() {
+  console.log('This function has been hoisted.');
+};
+```
+**functie expression**
+```JS
+expression(); //Output: "TypeError: expression is not a function
+
+var expression = function() {
+  console.log('Will this work?');
+};
 ```
 
 ## Best practice
