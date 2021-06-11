@@ -5,7 +5,7 @@ Een JavaScript closure is een simpel gezegt een functie die in een andere functi
 
 Een closure heeft volledige toegang tot de variabele die gedeclared zijn binnen zichzelf. Ook heeft de closure toegang tot elke variabele of functie in de global scope. Omgekeerd zijn alle variabelen en functies binnen de closure niet toegankelijk voor alle funcities waar de closure plaatsvind, en natuurlijk zijn ze ook niet toegankelijk voor alles in de global scope.
 
-### Scope chains
+## Scope chains
 * Het heeft toegang to zijn eigen scope - variabele die gedefineerd worden tussen de curley brackets
 * Toegang tot de variabele van de buitenste functie
 * Toegang tot de global variabelen
@@ -14,6 +14,7 @@ De afbeelding hieronder geeft wat meer inzicht in de die scope chains
 
 ![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/closures.png)
 
+## Voorbeelden van closure
 Hieronder zie je een voorbeeld van closures:
 
 ```JS
@@ -31,11 +32,25 @@ Je ziet hier twee functies, de `outer` functie en de `inner` functie. Bij `outer
 
 De scope van de variabele `b` is gelimiteerd  tot aan de `outer` functie. En de scope van de variabele `a` is gelimiteerd tot de `inner` functie.
 
-```JS
 
+Hieronder nog een voorbeeld van closures:
+```JS
+function makeFunc() {
+  var name = 'Mozilla';
+  function displayName() {
+    alert(name);
+  }
+  return displayName;
+}
+
+var myFunc = makeFunc();
+myFunc();
 ```
 
 Wat intessant is aan dit stukje code is dat de `displayName()` inner functie al returned uit de outer functie voor dat deze uitgevoerd is. Dit werkt dus omdat je closures heb in JavaScript. Een closure is een combinatie van een functie en de lexical environment waarin de functie werd gedeclareerd. Deze omgeving bestaat uit alle locale variabele die in de scope waren op het moment dat closure was gemaakt.
+
+## Mijn mening over closure
+Toen ik begon met lezen over closure vond ik het heel moeilijk om te begrijpen. Maar inmiddels is het een stuk duidelijker. Het is eigenlijk een heel klein en simpel begrip waar je altijd al gebruik van maakt in JS, alleen nu koppel je er een naam en begrip aan. Ik kan niet zeggen dat ik het begrip volledig begrijp, ik blijf het nog een beetje vaag vinden. Wel begrijp ik nu dat het een super vaak voorkomend ding is binnen JS en dat het belangrijk is om goed te begrijpen.
 
 ## Bronnen
 * Closures - JavaScript | MDN. (2021, 27 april). Mozilla. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
