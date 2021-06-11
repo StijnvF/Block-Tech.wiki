@@ -29,7 +29,11 @@ function outer() {
 ```
 Je ziet hier twee functies, de `outer` functie en de `inner` functie. Bij `outer` heb je een varabele `b` en wordt de `inner` functie gereturnt. Bij de `inner` functie heb je een variabele `a` en acces je de variabele `b` uit de `outer` functie.
 
+De scope van de variabele `b` is gelimiteerd  tot aan de `outer` functie. En de scope van de variabele `a` is gelimiteerd tot de `inner` functie.
 
+```JS
+
+```
 
 Wat intessant is aan dit stukje code is dat de `displayName()` inner functie al returned uit de outer functie voor dat deze uitgevoerd is. Dit werkt dus omdat je closures heb in JavaScript. Een closure is een combinatie van een functie en de lexical environment waarin de functie werd gedeclareerd. Deze omgeving bestaat uit alle locale variabele die in de scope waren op het moment dat closure was gemaakt.
 
