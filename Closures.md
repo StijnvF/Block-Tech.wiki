@@ -17,17 +17,17 @@ De afbeelding hieronder geeft wat meer inzicht in de die scope chains
 Hieronder zie je een voorbeeld van closures:
 
 ```JS
-function makeFunc() {
-  var name = 'Mozilla';
-  function displayName() {
-    alert(name);
-  }
-  return displayName;
+function outer() {
+   var b = 10;
+   function inner() {
+        
+         var a = 20; 
+         console.log(a+b);
+    }
+   return inner;
 }
-
-var myFunc = makeFunc();
-myFunc();
 ```
+Je ziet hier twee functies, de `outer` functie en de `inner` functie. Bij `outer` heb je een varabele `b` en wordt de `inner` functie gereturnt. Bij de `inner` functie heb je een variabele `a` en acces je de variabele `b` uit de `outer` functie.
 
 
 
