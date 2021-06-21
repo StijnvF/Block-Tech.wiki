@@ -20,15 +20,16 @@ Mijn concept is een matching-app die mensen gaat matchen op basis van hun favori
 * Wanneer ik de matching-app gebruik, wil ik mijn profiel kunnen aanmaken en aanpassen, zodat ik duidelijk kan maken wie ik ben en wat ik leuk vind.
 
 
-Ik wil verder werken met de laatste job story.
+Ik wil verder werken met de laatste job story. Dit heb ik besloten omdat ik in eerste instantie wilde werken met inloggen en registreren alleen is dit voor nu misschien te lastig. Het lijkt mij nog steeds wel interssant om verder te werken met een vorm van een account. Daarom dus ook de keuze voor het aanmaken van een account, weliswaar na dat je dan ingelogd zou zijn. Het aanpassen is voor mij ook een belangrijk onderdeel omdat ik veel moeite heb met applicaties waar het moeilijk is om je gegevens aan te passen. Hier wil ik dus een makkelijk en duidelijk proces van maken. 
 
 ## Requirements list
 
-* Account
-* Form -> naam, leeftijd, email etc...
-* profiel pagina
-* Start pagina --> wat moet je doen
-* Eventueel mogelijkheid om je gegeven aan te passen
+* Account (er van uit gaan dat je dus bent ingelogd en een account hebt)
+* Form. Een form om je gegevens in te vullen die je account moeten vormen.
+* profiel aanmaken pagina, dit is dan de pagina waar je jouw gegevens kan invullen.
+* Profiel aanpassen pagina, wanneer je gegevens staan genoteerd, zou het kunnen zijn dat je die wilt veranderen. Dat moet dan kunnen op deze pagina.
+* Start pagina. Dit is dan de pagina waar je normaal gesproken zou inloggen of registreren. Nu zal dat een pagina zijn met als hoof doel een aantal buttons die je doorsturen naar de pagina om je account te creëren.
+
 
 ## Target audience
 De doelgroep is heel breed. Deze matching-app kan eigenlijk voor iedereen zijn die opzoek is naar gezelschap. Mensen die een partner zoeken of mensen die gewoon op zoek zijn naar een praatje of wat vrienden. Iedereen is welkom.
