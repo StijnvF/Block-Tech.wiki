@@ -24,6 +24,8 @@ Ik wil verder werken met de laatste job story. Dit heb ik besloten omdat ik in e
 
 ## Requirements list
 
+Hier onder staan de dingen die nodig zijn om de gekozen job story uit te kunnen werken. Het gaat hier bij mij dus om deze job story: Wanneer ik de matching-app gebruik, wil ik mijn profiel kunnen aanmaken en aanpassen, zodat ik duidelijk kan maken wie ik ben en wat ik leuk vind.
+
 * Account (er van uit gaan dat je dus bent ingelogd en een account hebt)
 * Form. Een form om je gegevens in te vullen die je account moeten vormen.
 * profiel aanmaken pagina, dit is dan de pagina waar je jouw gegevens kan invullen.
