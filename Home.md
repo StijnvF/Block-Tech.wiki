@@ -1,5 +1,5 @@
 # Welcome to my project Tech Wiki.
-
+Voor het CMD programma Project Tech ga ik een Matching applicatie maken die mensen laat matchen op een specifieke voorkeur, in mijn geval je favoriete keuken. Op deze wiki staat de documentatie die bij het project hoort. Het zijn bijvoorbeeld opdrachten maar ook onderzoek naar welke templating engine ik wil gaan gebruiken. Al dit soort informatie over mijn project kan je in dit deel van mijn repo vinden.
 
 ### Project-tech
 * [Concept & Job stories & Requirements](https://github.com/StijnvF/Block-Tech/wiki/Concept-&-Job-stories-&-Requirements)
