@@ -30,5 +30,8 @@ Ik ben uiteindelijk dus voor ESLint gegaan omdat dit het meest volledige pakket 
 
 Als formatter heb ik eigenlijk altijd beautify gebruikt. Deze format dus als het waren je HTML en CSS bestanden zodat al je tabjes en spaties netjes staan. En ook dit voegt weer flink toe aan nette en overzichtelijke code. Ik heb ook nog naar prettier gekeken alleen wil ik deze niet gaan gebruiken omdat deze meteen na het opslaan van je bestand begint met formatten. Bij beautify kan ik beter zelf bepalen wanneer ik dit doe en dat vind ik persoonlijk fijner. Nu is het natuurlijk zo dat prettier veel meer talen support alleen voor dit project gaan wij niet gebruik maken van talen die Beautify niet support dus voor nu zit ik prima met Beautify. Ik realiseer mij ook dat Prettier ESlint goed aanvult en dat deze twee goed samen werken alleen ben ik graag eigenweis en maak ik dus gebruikt van Beautify.
 
+* na team onderdeel wel liever prettier
+* merk nu dat ik het lastig vind dat het niet meteen mooier word. zeker als je samenwerkt.
+
 **Bronnen**
 * Meghani, S. (2018, 31 mei). JavaScript Linting Tools Comparison - codeburst. Medium. https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49
