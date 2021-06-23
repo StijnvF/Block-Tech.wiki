@@ -4,6 +4,8 @@ Het deployen van een applicatie zijn alle activiteiten die nodig zijn om de appl
 
 ## Hosting services
 
+<img src="https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/digitalocean-vs-heroku-2.webp" width="600">
+
 Ik heb naar twee hosting services gekeken. Dit zijn Heroku en Digital Ocean. Beide platformen zijn vrij bekend en worden ook veel gebruikt. Ik heb de twee vergeleken en onderzocht om er achter te komen welke ik wilde gebruiken.
 
 ## Digital Ocean
