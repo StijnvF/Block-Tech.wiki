@@ -46,7 +46,7 @@ Bij Digital Ocean is de optie er om een VPS te maken, deze optie is er niet bij 
 
 Bij Heroku zijn er maar twee datacenters te vinden en dan is in de US en in europa. Digital Ocean heeft een breeder bezette beschikking over locaties zijn zijn namelijk te vinden in de US, Europa, Asie en in India.
 
-## conclusie van mijn keuze (in eerste instantie)
+## Conclusie van mijn keuze (in eerste instantie)
 
 Als ik zo naar beide platformen kijken dan haal ik er uit dat er eigenlijk geen foute keuze is. Wel zie ik ook dat Heroku in eerste instantie wat lastiger lijkt om te gebruiken voor mij en zelf wat intimiderend over komt. Dit heeft denk ik voornamelijk te maken met de grote hoeveelheid opties die er is. Digital Ocean ziet er heel makkelijk uit in gebruik. Dat is voor mij iets wat zeker meeweegt. Ondanks dat er iets minder dingen lijken te kunnen met Digital Ocean zijn er nog steeds heel veel dingen mogelijk en zit ik zeker niet verkeerd bij dit platform. Daarom kies ik er voor om Digital Ocean te gebruiken om mijn eerste webapplicatie te deployen.
 
