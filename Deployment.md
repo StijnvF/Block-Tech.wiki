@@ -77,3 +77,4 @@ Heroku werkt in heel veel dingen eigenlijk precies hetzelfde. Je kon wederom gew
 ### Bronnen
 * DigitalOcean Blog. (z.d.). Geraadpleegd op 18 mei 2021, van https://www.digitalocean.com/blog/latest-products-and-features-at-digitalocean-april-2021/
 * Software deployment. (2021, 13 maart). Geraadpleegd op 18 mei 2021, van https://en.wikipedia.org/wiki/Software_deployment
+* DigitalOcean vs Heroku | Which is better? (2021, 14 mei). Back4App Blog. https://blog.back4app.com/digitalocean-vs-heroku/
