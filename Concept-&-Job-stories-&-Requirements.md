@@ -5,7 +5,7 @@ Ik ben helemaal nieuw met Git. Alle kennis die ik heb van Github heb ik eerder d
 De tutorial heeft van de terminal was goed om te doen. Op deze manier kon ik de dingen die ik had gelezen en gehoord in de les wat meer toepassen en in de praktijk testen. De eerdere vragen gingen soepel, en later moest ik wat dingen opzoeken maar goed te doen. 
 
 ## License
-Bij de license ben ik voor MIT gegaan. Dit omdat hij kort en makkelijk is maar nog steeds doeltreffend. Ook kan iedereen alles doen zolang ze maar een kopie van de license toevoegen. Ik heb ook nog naar GNU gekeken, deze license is uitgebreider en heeft daardoor wat meer haken en ogen. Ook is hierdoor juist weer wat meer mogelijk. Alleen is voor dit vrij 'simpele' school project de MIT license meer dan genoeg.
+Bij de license ben ik voor MIT gegaan. Dit omdat hij kort en makkelijk is maar nog steeds doeltreffend. Ook kan iedereen alles doen zolang ze maar een kopie van de license toevoegen. Ik heb ook nog naar GNU gekeken, deze license is uitgebreider en heeft daardoor wat meer haken en ogen. Ook is hierdoor juist weer wat meer mogelijk. Alleen is voor dit vrij 'simpele' school project de MIT license meer dan genoeg. Verder zie ik ook dat op bijne elke repo waar ik om een MIT license wordt gebruikt. Ik gebrijp dat dit niet de enige reden moet zijn om voor iets te kiezen maar het zegt wel wat :)
 [License](https://github.com/StijnvF/Block-Tech/blob/main/LICENSE)
 
 ## Concept
