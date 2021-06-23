@@ -2,11 +2,54 @@
 
 Het deployen van een applicatie zijn alle activiteiten die nodig zijn om de applicatie beschikbaar te maken voor ons. 
 
-## Hosting service
+## Hosting services
 
-Ik heb naar twee hosting services gekeken. Bij Heroku vond ik het er in eerste instantie wat intimiderend uitzien. Maar ik had vernomen van wat mensen dat het niet heel lastig zou zijn om met Heroku aan de slag te gaan. Uiteindelijk was dit inderdaad niet heel moeilijk.
+Ik heb naar twee hosting services gekeken. Dit zijn Heroku en Digital Ocean. Beide platformen zijn vrij bekend en worden ook veel gebruikt. Ik heb de twee vergeleken en onderzocht om er achter te komen welke ik wilde gebruiken.
 
-Ik heb ook gekeken naar DigitalOcean en dit was eigenlijk nog simpeler. In eerste instantie dacht ik alleen dat ik hier voor moest betalen maar nadat ik mij had aangemeld voor de GitHub student pack was dit niet meer nodig.
+## Digital Ocean
+
+Digital Ocean biedt cloud services aan bedrijven en programmeurs. Met Digital Ocean kan je heel gemakkelijk een applicatie deployen. Deze applicaties kunnen dan allemaal tegelijk aan staan zonder dat er sprake is van prestatie verlies omdat Digital Ocean gebruikt maakt van verschillende cloud servers. Ook is Digital Ocean een van de grootste cloud hosting bedrijven die er is. In dus US waren ze in 2018 zelfs de grootste.
+
+Features:
+
+* Heel makkelijk te gebruiken
+* Gericht op developers
+* Je kan makkelijk een VPS maken die je kan runnen op je eigen besturingssysteem
+* Bekijk informatie over je server en maak backups
+* Er wordt geen onderscheid gemaakt tussen welke web apps je kan uploaden
+* Goede protectie met cloud firewalls
+* Je kan deployen vanaf veel platformen
+
+## Heroku
+
+Heroku is dus ook een bedrijf dat cloud hosting services aanbied. Programeurs hoeven zich bij Heroku geen zorgen te maken over de infrastructuur van hun app, ze kunnen zich meer focussen op het developen van de app. 
+
+Features:
+
+* Gerich op developers
+* Er worden veel programmeer talen gesupport
+* Er wordt gebruikt gemaakt van containers (dynos) die ervoor zorgen da het laden en nog veel meer sneller en efficienter gaat.
+* Je kan deployen vanaf veel verschillende platformen.
+
+
+## Andere verschillen
+
+**Kosten**
+
+Bij Heroku zijn er meer opties en daarom zijn de kosten ook hoger. Digital Ocean laat meer over aan de programmeur zelf en daarom kunnen zij de prijzen wat lager houden.
+
+**Server control**
+
+Bij Digital Ocean is de optie er om een VPS te maken, deze optie is er niet bij Heroku.
+
+**Datacenter locaties**
+
+Bij Heroku zijn er maar twee datacenters te vinden en dan is in de US en in europa. Digital Ocean heeft een breeder bezette beschikking over locaties zijn zijn namelijk te vinden in de US, Europa, Asie en in India.
+
+## conclusie van mijn keuze (in eerste instantie)
+
+Als ik zo naar beide platformen kijken dan haal ik er uit dat er eigenlijk geen foute keuze is. Wel zie ik ook dat Heroku in eerste instantie wat lastiger lijkt om te gebruiken voor mij en zelf wat intimiderend over komt. Dit heeft denk ik voornamelijk te maken met de grote hoeveelheid opties die er is. Digital Ocean ziet er heel makkelijk uit in gebruik. Dat is voor mij iets wat zeker meeweegt. Ondanks dat er iets minder dingen lijken te kunnen met Digital Ocean zijn er nog steeds heel veel dingen mogelijk en zit ik zeker niet verkeerd bij dit platform. Daarom kies ik er voor om Digital Ocean te gebruiken om mijn eerste webapplicatie te deployen.
+
 
 ## Ervaring met DigitalOcean
 Na een korte tutorial video die ik was tegen gekomen op de site van DigitalOcean kwam ik al een heel eind. Het proces kwam voornamelijk neer op het linken van je GitHub met je account en vandaar kon je gemakkelijk je webapplicatie hosten. Ik liep wel tegen een probleem aan, eerst kreeg ik een error en kon ik niet deployen. ik had daar even kort wat over opgezocht en kwam er niet direct uit. Gelukkig kon ik aan een vriend vragen of hij wist hoe dit zat en dat bleek hij te weten. Ik moest namelijk nog 1 regel code toevoegen aan mijn server.js bestand. Deze regel: `const port = process.env.PORT || 3000`. Dit is nodig omdat DigitalOcean zijn eigen port nodig heeft om mijn webapplicatie te kunnen hosten. Nadat ik dit probleem had opgelost ging alles prima en was mijn applicatie met een paar minuten live. https://block-tech-rny25.ondigitalocean.app/
@@ -14,7 +57,7 @@ Na een korte tutorial video die ik was tegen gekomen op de site van DigitalOcean
 In de foto hieronder zie je dat mijn applicatie ook live staat.
 ![](https://github.com/StijnvF/Block-Tech/blob/main/Wiki_img/digitalocean.1.png)
 
-### environment variables
+### Environment variables
 
 Bij mijn webapplicatie zit natuurlijk een `.env` file. Hier bevinden zich te wachtwoorden en andere belangrijke dingen die de gebruiker niet mag zien. Deze `.env` staat natuurlijk in een `.gitignore` en daarom is deze niet zichtbaar op mijn github repo. Dit zorgt er natuurlijk ook voor dat de webapplicatie niet werkt, want deze gegevens zijn uiteraard wel nodig. Hier is een handige oplossing voor, namelijk environment variables. Je kan hier de gegevens die normaal in je `.env` staan invullen en op deze manier heeft de hosting service de nodige informatie om de applicatie te kunnen runnen. 
 
